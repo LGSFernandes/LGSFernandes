@@ -15,7 +15,7 @@
   </tr>
 </table>
 
-<p align="center"><a href="mailto:luckas.fernandes14@gmail.com"><img src="./assets/btn-email.svg" width="22%" alt="Email"></a><a href="https://www.linkedin.com/in/luckas-guylherme-souto-da-cunha-fernandes-8b9b16345/"><img src="./assets/btn-linkedin.svg" width="22%" alt="LinkedIn"></a><a href="https://leetcode.com/u/LGSFernandes/"><img src="./assets/btn-leetcode.svg" width="22%" alt="LeetCode"></a><a href="https://github.com/LGSFernandes?tab=repositories"><img src="./assets/btn-github.svg" width="22%" alt="GitHub"></a></p>
+<p align="center"><a href="mailto:luckas.fernandes14@gmail.com"><img src="./assets/btn-email.svg" width="22%" alt="Email"></a><!--<a href="https://www.linkedin.com/in/luckas-guylherme-souto-da-cunha-fernandes-8b9b16345/"><img src="./assets/btn-linkedin.svg" width="22%" alt="LinkedIn"></a>--><a href="https://leetcode.com/u/LGSFernandes/"><img src="./assets/btn-leetcode.svg" width="22%" alt="LeetCode"></a><a href="https://github.com/LGSFernandes?tab=repositories"><img src="./assets/btn-github.svg" width="22%" alt="GitHub"></a></p>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -139,7 +139,7 @@ Aplicação de comércio eletrônico de vestimentas e utilitários infantis, com
 
 Aberto a trocar conhecimento, colaborar em projetos e conversar sobre tecnologia e computação.
 
-<p align="center"><a href="mailto:luckas.fernandes14@gmail.com"><img src="./assets/btn-contact-email.svg" width="44%" alt="Enviar e-mail"></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/luckas-guylherme-souto-da-cunha-fernandes-8b9b16345/"><img src="./assets/btn-contact-linkedin.svg" width="44%" alt="Conectar no LinkedIn"></a></p>
+<p align="center"><a href="mailto:luckas.fernandes14@gmail.com"><img src="./assets/btn-contact-email.svg" width="44%" alt="Enviar e-mail"></a> &nbsp;&nbsp; <!--<a href="https://www.linkedin.com/in/luckas-guylherme-souto-da-cunha-fernandes-8b9b16345/"><img src="./assets/btn-contact-linkedin.svg" width="44%" alt="Conectar no LinkedIn"></a>--></p>
 
 <img src="./assets/footer.svg" alt="Feito com dedicação, curiosidade e muitos commits" width="100%">
 
